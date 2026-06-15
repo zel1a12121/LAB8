@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "T7eepapeHFQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\samp1\\Desktop\\lab8_project\\HRSystem\\HRSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\samp1\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\samp1\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\samp1\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
